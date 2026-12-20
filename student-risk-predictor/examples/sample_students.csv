@@ -1,0 +1,5 @@
+name,attendance_rate,study_hours_week,assignment_completion,previous_gpa,sleep_hours,commute_minutes,missed_deadlines
+Example A (engaged),0.95,16,0.98,3.6,7.5,25,0
+Example B (borderline),0.78,8,0.72,2.6,6.5,55,2
+Example C (struggling),0.52,3,0.38,1.7,5.2,95,6
+Example D (long commute),0.88,12,0.9,3.1,6.0,120,1

@@ -1,0 +1,11 @@
+Student Risk Predictor
+Original application code by Ammar.
+
+This project uses scikit-learn, licensed under the BSD-3-Clause license.
+Source: https://github.com/scikit-learn/scikit-learn
+License text: https://github.com/scikit-learn/scikit-learn/blob/main/COPYING
+
+No upstream scikit-learn source code is copied in this project; it is
+original application code that calls the scikit-learn library.
+The original code in this project is released under the MIT License
+(see LICENSE).

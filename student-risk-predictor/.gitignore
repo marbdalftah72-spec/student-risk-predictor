@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+node_modules/
+# Generated artifacts (regenerate with: python main.py train ...)
+*.pkl
+metrics.json

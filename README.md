@@ -347,3 +347,14 @@ Original application code by Ammar. This project uses
 **BSD-3-Clause**; no upstream scikit-learn code is copied here. See
 [`NOTICE.txt`](NOTICE.txt). The original code in this repository may be
 reused under the MIT License (see [`LICENSE`](LICENSE)).
+
+
+---
+
+## 🖼️ Project Snapshot
+
+![Student Risk Predictor cover](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=160&section=header&text=Student%20Risk%20Predictor&fontSize=38&fontColor=ffffff&animation=fadeIn)
+
+![Student Risk Predictor repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=student-risk-predictor&theme=tokyonight&hide_border=true)
+
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)

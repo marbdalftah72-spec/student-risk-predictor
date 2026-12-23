@@ -11,7 +11,7 @@ band, the top factors behind each score, and transparent rule-based support
 suggestions. Original application code by **Ammar Studio** (AI engineering
 student, Egypt), built on [scikit-learn](https://github.com/scikit-learn/scikit-learn).
 
-[LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) ·
+[LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) ·
 [GitHub](https://github.com/marbdalftah72-spec)
 
 > **Honest scope — read this first.** The training data is *synthetic*,
@@ -357,4 +357,4 @@ reused under the MIT License (see [`LICENSE`](LICENSE)).
 
 ![Student Risk Predictor repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=student-risk-predictor&theme=tokyonight&hide_border=true)
 
-[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
